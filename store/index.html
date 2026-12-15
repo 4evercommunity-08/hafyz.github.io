@@ -913,7 +913,11 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 -->
-</head><body>
+<style>
+.inside .hz-sold{display:inline-flex;align-items:center;padding:8px 15px;color:#fff7e9;background:#480e1b;border:1px solid #fff7e966;border-radius:30px;font:700 13px/1.25 Sans,sans-serif;letter-spacing:.11em;white-space:nowrap}
+.inside .store-hero a.sold-link{display:block;max-width:450px;background:none;color:var(--milk);font:18px/1.6 Sans,sans-serif}
+.inside .store-hero a.sold-link:hover{text-decoration:underline}
+</style></head><body>
 <div id="hafyzCookieBanner" hidden>
   <div class="hafyz-cookie-row">
     <div class="hafyz-cookie-copy">
@@ -954,11 +958,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         </div>
 
         <div class="hero-copy reveal">
-          <p data-i18n="heroCopy">
-            Music, objects, and things worth keeping.
-            Explore official HAFYZ releases, digital editions,
-            merchandise and future limited collections.
-          </p>
+          <a class="sold-link" href="#contact" data-id="Semua produk sudah habis. Daftar di bawah untuk mendapat kabar tentang rilisan baru dan stok yang kembali tersedia.">All items are sold out. Sign up below for news about future releases and restocks.</a>
         </div>
       </div>
     <div class="filters wrap"><a href="#music">Music</a><a href="#physical">Physical</a><a href="#merch">Merch</a><a href="#bundles">Bundles</a><a href="#contact">Contact</a></div></section>
@@ -970,17 +970,14 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <p class="kicker" data-i18n="musicKicker">Music</p>
             <h2 class="title" data-i18n="musicTitle">Digital releases.</h2>
           </div>
-          <p class="desc" data-i18n="musicDesc">
-            Official digital editions of HAFYZ releases, prepared for
-            instant delivery after purchase.
-          </p>
+          <p class="desc" data-id="Edisi digital resmi HAFYZ.">Official digital editions from HAFYZ.</p>
         </div>
 
         <div class="store-grid">
 
           <article class="product reveal">
             <div class="product-art">
-              <span class="product-tag" data-i18n="tagDigitalSingle">Digital single</span>
+              <span class="product-tag hz-sold">SOLD OUT</span>
               <img src="/yckmn/you-can-keep-my-name.jpg"
                    alt="you can keep my name (After Hours) cover art"
                    loading="eager">
@@ -990,33 +987,15 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
               <p class="product-type" data-i18n="typeMusic2026">Music · 2026</p>
               <h3>you can keep my name<br>(After Hours)</h3>
               <p class="product-meta" data-i18n="tagDigitalSingle">Digital Single</p>
-              <p class="product-description" data-i18n="yckmnDesc">
-                A digital edition of the After Hours single,
-                prepared for instant download.
-              </p>
+              <p class="product-description" data-id="Edisi digital singel After Hours.">Digital edition of the After Hours single.</p>
 
-              <div class="product-actions">
-                <a class="btn btn-primary"
-                   href="https://hafyz.my.id/yckmn/"
-                   aria-label="View you can keep my name"
-                   data-i18n="viewRelease">
-                  View release
-                </a>
-
-                <a class="btn btn-secondary"
-                   href="https://payhip.com/b/pVJBz"
-                   target="_blank" rel="noopener"
-                   aria-label="Purchase digital single"
-                   data-i18n="buyDigital">
-                  Buy digital
-                </a>
-              </div>
+              
             </div>
           </article>
 
         </div>
 
-        <div class="store-note reveal" data-id="Pembayaran digital dilakukan di Payhip.">Digital checkout opens on Payhip.</div>
+        
       </div>
     </section>
 
@@ -1043,7 +1022,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           <div class="cute-grid">
             <article class="cute-card featured">
               <div class="cute-card-art">
-                <span class="product-tag collector-badge" data-i18n="newReleaseTag">Collector's Edition</span>
+                <span class="product-tag hz-sold">SOLD OUT</span>
                 <img src="/store/hafyz_vinyl_cream_beige.png" alt="cute, but annoying (After Hours) Cream/Beige vinyl" loading="lazy" width="1254" height="1254">
               </div>
               <div class="cute-card-info">
@@ -1051,12 +1030,12 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
                 <h4>Cream/Beige</h4>
                 <p class="price">Rp549.000</p>
                 <p class="product-description" data-i18n="cuteCreamDesc">The warm, nostalgic colourway inspired by the cover's cap and pale shirt.</p>
-                <div class="product-actions"><button class="btn btn-primary" type="button" disabled data-id="Segera hadir">Coming soon</button></div>
+                
               </div>
             </article>
             <article class="cute-card">
               <div class="cute-card-art">
-                <span class="product-tag" data-i18n="newReleaseTag">New release</span>
+                <span class="product-tag hz-sold">SOLD OUT</span>
                 <img src="/store/hafyz_vinyl_deep_navy_blue.png" alt="cute, but annoying (After Hours) Deep Navy Blue vinyl" loading="lazy" width="1254" height="1254">
               </div>
               <div class="cute-card-info">
@@ -1064,12 +1043,12 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
                 <h4>Deep Navy Blue</h4>
                 <p class="price">Rp449.000</p>
                 <p class="product-description" data-i18n="cuteNavyDesc">A bold, deep blue pressing inspired by the dark collar details in the artwork.</p>
-                <div class="product-actions"><button class="btn btn-primary" type="button" disabled data-id="Segera hadir">Coming soon</button></div>
+                
               </div>
             </article>
             <article class="cute-card featured">
               <div class="cute-card-art">
-                <span class="product-tag collector-badge" data-i18n="bundleTag">Limited Bundle</span>
+                <span class="product-tag hz-sold">SOLD OUT</span>
                 <img src="/store/hafyz_vinyl_bundle.png" alt="cute, but annoying (After Hours) Double Color Vinyl Bundle" loading="lazy" width="1254" height="1254">
               </div>
               <div class="cute-card-info">
@@ -1077,7 +1056,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
                 <h4>Two colors. One story.</h4>
                 <p class="price">Rp899.000</p>
                 <p class="product-description" data-i18n="cuteBundleDesc">Both colourways together: Cream/Beige and Deep Navy Blue in one collectible set.</p>
-                <div class="product-actions"><button class="btn btn-primary" type="button" disabled data-id="Segera hadir">Coming soon</button></div>
+                
               </div>
             </article>
           </div>
@@ -1086,7 +1065,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <div class="collector-showcase reveal">
           <div class="collector-showcase-card">
             <div class="collector-showcase-art">
-              <span class="product-tag collector-badge" data-i18n="outOfStockTag">Out of stock</span>
+              <span class="product-tag hz-sold">SOLD OUT</span>
               <img src="/store/xoxo-im-done-after-hours-cosmic-orange-vinyl.png" alt="xoxo, i'm done (After Hours) Cosmic Orange Collector's Edition vinyl mockup" loading="lazy" width="1200" height="905">
             </div>
             <div class="collector-showcase-info">
@@ -1094,16 +1073,16 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
               <h3>Cosmic Orange</h3>
               <p class="collector-edition-label" data-i18n="collectorEditionLabel">Collector's Edition</p>
               <p class="price">Rp999.000</p>
-              <p class="product-status preorder" data-i18n="outOfStockStatus">Out of stock</p>
+              
               <p class="product-feature" data-i18n="cosmicFeature"><strong>Exclusive bonus track:</strong> “x-Friends (After Hours Reimagined)”</p>
               <p class="product-description" data-i18n="cosmicDesc">The Cosmic Orange Collector's Edition, featuring the exclusive bonus track available only on this edition.</p>
-              <div class="product-actions"><a class="btn btn-secondary soldout" data-i18n="soldOut" aria-disabled="true">Sold out</a></div>
+              
             </div>
           </div>
 
           <div class="collector-showcase-card">
             <div class="collector-showcase-art">
-              <span class="product-tag collector-badge" data-i18n="outOfStockTag">Out of stock</span>
+              <span class="product-tag hz-sold">SOLD OUT</span>
               <img src="/store/xoxo-im-done-after-hours-after-hours-burgundy-vinyl.png" alt="xoxo, i'm done (After Hours) After Hours Burgundy Collector's Edition vinyl mockup" loading="lazy" width="1200" height="905">
             </div>
             <div class="collector-showcase-info">
@@ -1111,79 +1090,79 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
               <h3>After Hours Burgundy</h3>
               <p class="collector-edition-label" data-i18n="collectorEditionLabel">Collector's Edition</p>
               <p class="price">Rp699.000</p>
-              <p class="product-status preorder" data-i18n="outOfStockStatus">Out of stock</p>
+              
               <p class="product-description" data-i18n="burgundyDesc">A premium Collector's Edition pressed on deep After Hours Burgundy vinyl, made for the physical collection.</p>
-              <div class="product-actions"><a class="btn btn-secondary soldout" data-i18n="soldOut" aria-disabled="true">Sold out</a></div>
+              
             </div>
           </div>
         </div>
 
         <div class="standard-heading reveal">
           <span></span>
-          <p data-i18n="soldOutColorsHeading">More colors · Out of stock</p>
+          <p data-id="Pilihan warna lainnya">More colors</p>
           <span></span>
         </div>
 
         <div class="store-grid more-editions-grid reveal">
           <article class="product">
             <div class="product-art">
-              <span class="product-tag" data-i18n="outOfStockTag">Out of stock</span>
+              <span class="product-tag hz-sold">SOLD OUT</span>
               <img src="/store/xoxo-im-done-after-hours-just-black-vinyl.png" alt="xoxo, i'm done (After Hours) Just Black vinyl mockup" loading="lazy" width="800" height="600">
             </div>
             <div class="product-info">
               <p class="product-type">xoxo, i'm done (After Hours)</p>
               <h3>Just Black</h3>
               <p class="price">Rp699.000</p>
-              <p class="product-description" data-i18n="soldOutNote">Currently out of stock.</p>
+              
             </div>
           </article>
           <article class="product">
             <div class="product-art">
-              <span class="product-tag" data-i18n="outOfStockTag">Out of stock</span>
+              <span class="product-tag hz-sold">SOLD OUT</span>
               <img src="/store/xoxo-im-done-after-hours-metallic-silver-vinyl.png" alt="xoxo, i'm done (After Hours) Metallic Silver vinyl mockup" loading="lazy" width="800" height="600">
             </div>
             <div class="product-info">
               <p class="product-type">xoxo, i'm done (After Hours)</p>
               <h3>Metallic Silver</h3>
               <p class="price">Rp749.000</p>
-              <p class="product-description" data-i18n="soldOutNote">Currently out of stock.</p>
+              
             </div>
           </article>
           <article class="product">
             <div class="product-art">
-              <span class="product-tag" data-i18n="outOfStockTag">Out of stock</span>
+              <span class="product-tag hz-sold">SOLD OUT</span>
               <img src="/store/xoxo-im-done-after-hours-shinny-gold-vinyl.png" alt="xoxo, i'm done (After Hours) Shiny Gold vinyl mockup" loading="lazy" width="800" height="600">
             </div>
             <div class="product-info">
               <p class="product-type">xoxo, i'm done (After Hours)</p>
               <h3>Shiny Gold</h3>
               <p class="price">Rp749.000</p>
-              <p class="product-description" data-i18n="soldOutNote">Currently out of stock.</p>
+              
             </div>
           </article>
           <article class="product">
             <div class="product-art">
-              <span class="product-tag" data-i18n="outOfStockTag">Out of stock</span>
+              <span class="product-tag hz-sold">SOLD OUT</span>
               <img src="/store/xoxo-im-done-after-hours-navy-denim-vinyl.png" alt="xoxo, i'm done (After Hours) Navy Denim vinyl mockup" loading="lazy" width="800" height="600">
             </div>
             <div class="product-info">
               <p class="product-type">xoxo, i'm done (After Hours)</p>
               <h3>Navy Denim</h3>
               <p class="price">Rp749.000</p>
-              <p class="product-description" data-i18n="soldOutNote">Currently out of stock.</p>
+              
             </div>
           </article>
         </div>
 
         <div class="standard-heading reveal">
           <span></span>
-          <p data-i18n="alsoAvailableHeading">Also available · Standard Vinyl</p>
+          <p data-id="Vinyl Standar">Standard Vinyl</p>
           <span></span>
         </div>
 
         <div class="standard-vinyl-card reveal">
           <div class="standard-vinyl-art">
-            <span class="product-tag" data-i18n="vinylOutOfStockTag">Vinyl LP · Out of stock</span>
+            <span class="product-tag hz-sold">SOLD OUT</span>
             <img src="/store/x-friends-after-hours-vinyl.png" alt="x-Friends (After Hours) vinyl mockup" loading="lazy" width="1200" height="900">
           </div>
           <div class="standard-vinyl-info">
@@ -1192,15 +1171,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <p class="product-meta">Vinyl</p>
             <p class="price">Rp299.000</p>
             <p class="product-description" data-i18n="xfriendsDesc">The official vinyl edition of <em>x-Friends (After Hours)</em>. A standard physical pressing for the After Hours era.</p>
-            <div class="product-actions">
-              <span class="btn btn-disabled" aria-disabled="true" data-i18n="soldOut">Sold out</span>
-            </div>
+            
           </div>
         </div>
 
-        <div class="store-note reveal" data-i18n="availabilityNote">
-          <strong>Availability:</strong> All physical xoxo, i'm done (After Hours) editions and x-Friends (After Hours) are currently out of stock. Digital releases remain available.
-        </div>
+        
       </div>
     </section>
 
@@ -1211,26 +1186,24 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <p class="kicker" data-i18n="merchKicker">Merchandise</p>
             <h2 class="title" data-i18n="merchTitle">Wear the era.</h2>
           </div>
-          <p class="desc" data-i18n="merchDesc">
-            Official HAFYZ objects and apparel are coming to the Store.
-          </p>
+          <p class="desc" data-id="Pakaian, poster, dan koleksi resmi HAFYZ.">Official apparel, prints and collectibles.</p>
         </div>
 
         <div class="coming">
           <article class="coming-card reveal">
-            <span data-i18n="comingSoonTag">Coming soon</span>
+            <span class="hz-sold">SOLD OUT</span>
             <h3 data-i18n="tshirtsTitle">T-Shirts.</h3>
             <p data-i18n="tshirtsDesc">Official HAFYZ apparel and era-specific designs.</p>
           </article>
 
           <article class="coming-card reveal">
-            <span data-i18n="comingSoonTag">Coming soon</span>
+            <span class="hz-sold">SOLD OUT</span>
             <h3 data-i18n="postersTitle">Posters.</h3>
             <p data-i18n="postersDesc">Physical artwork, tour posters and limited prints.</p>
           </article>
 
           <article class="coming-card reveal">
-            <span data-i18n="comingSoonTag">Coming soon</span>
+            <span class="hz-sold">SOLD OUT</span>
             <h3 data-i18n="objectsTitle">Objects.</h3>
             <p data-i18n="objectsDesc">Small editions and things built around the music.</p>
           </article>
@@ -1245,28 +1218,26 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <p class="kicker" data-i18n="bundlesKicker">Bundles</p>
             <h2 class="title" data-i18n="bundlesTitle">More to keep.</h2>
           </div>
-          <p class="desc" data-i18n="bundlesDesc">
-            Limited combinations of music, artwork and merchandise will appear here.
-          </p>
+          <p class="desc" data-id="Paket terbatas berisi musik, artwork, dan merchandise.">Limited sets of music, artwork and merchandise.</p>
         </div>
 
         <div class="coming">
           <article class="coming-card reveal">
-            <span data-i18n="comingSoonTag">Coming soon</span>
+            <span class="hz-sold">SOLD OUT</span>
             <h3 data-i18n="digitalMerchTitle">Digital + Merch.</h3>
-            <p data-i18n="digitalMerchDesc">Pair a digital release with selected physical items.</p>
+            <p data-id="Rilisan digital bersama merchandise pilihan.">Digital releases paired with selected merchandise.</p>
           </article>
 
           <article class="coming-card reveal">
-            <span data-i18n="comingSoonTag">Coming soon</span>
+            <span class="hz-sold">SOLD OUT</span>
             <h3 data-i18n="deluxeTitle">Deluxe editions.</h3>
             <p data-i18n="deluxeDesc">Expanded digital packages with additional materials.</p>
           </article>
 
           <article class="coming-card reveal">
-            <span data-i18n="comingSoonTag">Coming soon</span>
+            <span class="hz-sold">SOLD OUT</span>
             <h3 data-i18n="limitedDropsTitle">Limited drops.</h3>
-            <p data-i18n="limitedDropsDesc">Small-run releases available while they last.</p>
+            <p data-id="Rilisan HAFYZ dalam jumlah terbatas.">Small-run releases from HAFYZ.</p>
           </article>
         </div>
       </div>
@@ -1313,92 +1284,92 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <div class="legal"><small>© 2026 HAFYZ · SOUR+ Entertainment Inc.</small><div><a href="/privacy-policy/" data-id="Privasi">Privacy</a><a href="/terms/" data-id="Ketentuan">Terms</a><button id="hzSettings" type="button" data-id="Pengaturan cookie">Cookie settings</button></div></div></footer>
 <script>(()=>{const copy={
         en:{
-          navMusic:'Music',navPhysical:'Physical',navMerch:'Merch',navBundles:'Bundles',navWebsite:'Website',navContact:'Contact',
-          heroEyebrow:'Official Store',heroTitle:'HAFYZ<br>STORE.',
-          heroCopy:'Music, objects, and things worth keeping. Explore official HAFYZ releases, digital editions, merchandise and future limited collections.',
-          musicKicker:'Music',musicTitle:'Digital releases.',musicDesc:'Official digital editions of HAFYZ releases, prepared for instant delivery after purchase.',
+          
+          heroEyebrow:'Official Store',
+          
+          musicKicker:'Music',musicTitle:'Digital releases.',
           tagDigitalSingle:'Digital single',typeMusic2026:'Music · 2026',
-          yckmnDesc:'A digital edition of the After Hours single, prepared for instant download.',
-          viewRelease:'View release ↗',buyDigital:'Buy digital',
-          digitalNote:'Digital purchases will be delivered automatically after successful payment. Checkout will be activated here once the Store payment and delivery provider is connected.',
+          
+          
+          
           physicalKicker:'Physical',physicalTitle:'Collector\'s vinyl.',
           physicalDesc:'The <em>xoxo, i\'m done (After Hours)</em> Collector\'s Editions take the spotlight, with limited colour pressings made for collectors.',
-          cuteHighlightKicker:'New release · Featured',cuteHighlightTitle:'cute, but annoying<br>(After Hours)',cuteHighlightDesc:'A three-piece vinyl drop for the newest HAFYZ single: two individual colourways and one complete double-colour bundle.',newReleaseTag:'New release',bundleTag:'Limited Bundle',cuteCollectorLabel:'Collector\'s Edition',cuteStandardLabel:'Standard Edition',cuteBundleLabel:'Double Color Bundle',cuteCreamDesc:'The warm, nostalgic colourway inspired by the cover\'s cap and pale shirt.',cuteNavyDesc:'A bold, deep blue pressing inspired by the dark collar details in the artwork.',cuteBundleDesc:'Both colourways together: Cream/Beige and Deep Navy Blue in one collectible set.',preorderCute:'Pre-order ↗',
-          preorderOpenTag:'Collector\'s Edition · Pre-order open',collectorEditionLabel:'Collector\'s Edition',
-          shipsAfter:'Pre-order · Ships after September 18, 2026',outOfStockTag:'Out of stock',outOfStockStatus:'Out of stock',soldOutColorsHeading:'More colors · Out of stock',soldOutNote:'Currently out of stock.',vinylOutOfStockTag:'Vinyl LP · Out of stock',
+          cuteHighlightKicker:'New release · Featured',cuteHighlightTitle:'cute, but annoying<br>(After Hours)',cuteHighlightDesc:'A three-piece vinyl drop for the newest HAFYZ single: two individual colourways and one complete double-colour bundle.',cuteCollectorLabel:'Collector\'s Edition',cuteStandardLabel:'Standard Edition',cuteBundleLabel:'Double Color Bundle',cuteCreamDesc:'The warm, nostalgic colourway inspired by the cover\'s cap and pale shirt.',cuteNavyDesc:'A bold, deep blue pressing inspired by the dark collar details in the artwork.',cuteBundleDesc:'Both colourways together: Cream/Beige and Deep Navy Blue in one collectible set.',
+          collectorEditionLabel:'Collector\'s Edition',
+          
           cosmicFeature:'<strong>Exclusive bonus track:</strong> “x-Friends (After Hours Reimagined)”',
           cosmicDesc:'The Cosmic Orange Collector\'s Edition, featuring the exclusive bonus track available only on this edition.',
           burgundyDesc:'A premium Collector\'s Edition pressed on deep After Hours Burgundy vinyl, made for the physical collection.',
-          preorderNow:'Pre-order now ↗',
-          soldOut:'Sold out',
-          moreColorsHeading:'More colors · Coming soon',comingSoonTag:'Coming soon',releaseDateNote:'Release date: September 18, 2026.',
-          alsoAvailableHeading:'Also available · Standard Vinyl',vinylAvailableTag:'Vinyl LP · Available',
+          
+          
+          
+          
           typePhysical2026:'Physical · 2026',
           xfriendsDesc:'The official vinyl edition of <em>x-Friends (After Hours)</em>. A standard physical pressing for the After Hours era.',
-          buyVinyl:'Buy vinyl ↗',
-          availabilityNote:'<strong>Ketersediaan:</strong> Semua edisi fisik xoxo, i\'m done (After Hours) dan x-Friends (After Hours) sedang habis. Rilisan digital tetap tersedia.',
-          merchKicker:'Merchandise',merchTitle:'Wear the era.',merchDesc:'Official HAFYZ objects and apparel are coming to the Store.',
+          
+          
+          merchKicker:'Merchandise',merchTitle:'Wear the era.',
           tshirtsTitle:'T-Shirts.',tshirtsDesc:'Official HAFYZ apparel and era-specific designs.',
           postersTitle:'Posters.',postersDesc:'Physical artwork, tour posters and limited prints.',
           objectsTitle:'Objects.',objectsDesc:'Small editions and things built around the music.',
-          bundlesKicker:'Bundles',bundlesTitle:'More to keep.',bundlesDesc:'Limited combinations of music, artwork and merchandise will appear here.',
-          digitalMerchTitle:'Digital + Merch.',digitalMerchDesc:'Pair a digital release with selected physical items.',
+          bundlesKicker:'Bundles',bundlesTitle:'More to keep.',
+          digitalMerchTitle:'Digital + Merch.',
           deluxeTitle:'Deluxe editions.',deluxeDesc:'Expanded digital packages with additional materials.',
-          limitedDropsTitle:'Limited drops.',limitedDropsDesc:'Small-run releases available while they last.',
+          limitedDropsTitle:'Limited drops.',
           contactKicker:'Store updates',contactTitle:'Stay close.',contactDesc:'Get notified when new digital releases, merchandise and limited drops arrive.',
           updatesLead:'Be the first to know when something new lands in the HAFYZ Store.',
           getUpdates:'Get updates',noSpamNote:'No spam. Unsubscribe anytime.',
-          notifyOk:'Thanks — check your inbox to confirm your subscription.',
-          footerBrandCopy:'Official website of HAFYZ. Music, live, press and selected work from the world of SOUR+.',
-          footerExplore:'Explore',footerTour:'Tour',footerAbout:'About',
-          footerProfessional:'Professional',footerPressKit:'Press Kit',
-          footerLegal:'Legal',footerPrivacy:'Privacy Policy',footerTerms:'Terms of Use',
-          footerCopyright:'© 2026 HAFYZ, under exclusive license to SOUR+ Entertainment Inc. All rights reserved.',
-          footerMadeWith:'Made with 🖤 in Pekanbaru'
+          
+          
+          
+          
+          
+          
+          
         },
         id:{
-          navMusic:'Musik',navPhysical:'Fisik',navMerch:'Merch',navBundles:'Bundel',navWebsite:'Website',navContact:'Kontak',
-          heroEyebrow:'Toko Resmi',heroTitle:'HAFYZ<br>STORE.',
-          heroCopy:'Musik, barang, dan hal-hal yang layak disimpan. Jelajahi rilisan resmi HAFYZ, edisi digital, merchandise, dan koleksi terbatas mendatang.',
-          musicKicker:'Musik',musicTitle:'Rilisan digital.',musicDesc:'Edisi digital resmi rilisan HAFYZ, siap dikirim instan setelah pembelian.',
+          
+          heroEyebrow:'Toko Resmi',
+          
+          musicKicker:'Musik',musicTitle:'Rilisan digital.',
           tagDigitalSingle:'Single digital',typeMusic2026:'Musik · 2026',
-          yckmnDesc:'Edisi digital dari single After Hours, siap untuk diunduh instan.',
-          viewRelease:'Lihat rilisan ↗',buyDigital:'Beli digital',
-          digitalNote:'Pembelian digital akan dikirim otomatis setelah pembayaran berhasil. Checkout akan diaktifkan di sini setelah penyedia pembayaran dan pengiriman Store terhubung.',
+          
+          
+          
           physicalKicker:'Fisik',physicalTitle:'Vinyl koleksi.',
           physicalDesc:'Edisi Collector\'s <em>xoxo, i\'m done (After Hours)</em> jadi sorotan, dengan cetakan warna terbatas untuk kolektor.',
-          cuteHighlightKicker:'Rilisan baru · Sorotan',cuteHighlightTitle:'cute, but annoying<br>(After Hours)',cuteHighlightDesc:'Tiga pilihan vinyl untuk single terbaru HAFYZ: dua warna individual dan satu bundle dua warna lengkap.',newReleaseTag:'Rilisan baru',bundleTag:'Bundle Terbatas',cuteCollectorLabel:'Collector\'s Edition',cuteStandardLabel:'Standard Edition',cuteBundleLabel:'Bundle Dua Warna',cuteCreamDesc:'Varian hangat dan nostalgik yang terinspirasi dari topi serta baju pada cover.',cuteNavyDesc:'Piringan biru gelap yang bold, terinspirasi dari detail kerah pada artwork.',cuteBundleDesc:'Kedua varian sekaligus: Cream/Beige dan Deep Navy Blue dalam satu set koleksi.',preorderCute:'Pre-order ↗',
-          preorderOpenTag:'Collector\'s Edition · Pre-order dibuka',collectorEditionLabel:'Collector\'s Edition',
-          shipsAfter:'Pre-order · Dikirim setelah 18 September 2026',outOfStockTag:'Habis',outOfStockStatus:'Habis',soldOutColorsHeading:'Warna lainnya · Habis',soldOutNote:'Saat ini habis.',vinylOutOfStockTag:'Vinyl LP · Habis',
+          cuteHighlightKicker:'Rilisan baru · Sorotan',cuteHighlightTitle:'cute, but annoying<br>(After Hours)',cuteHighlightDesc:'Tiga pilihan vinyl untuk single terbaru HAFYZ: dua warna individual dan satu bundle dua warna lengkap.',cuteCollectorLabel:'Collector\'s Edition',cuteStandardLabel:'Standard Edition',cuteBundleLabel:'Bundle Dua Warna',cuteCreamDesc:'Varian hangat dan nostalgik yang terinspirasi dari topi serta baju pada cover.',cuteNavyDesc:'Piringan biru gelap yang bold, terinspirasi dari detail kerah pada artwork.',cuteBundleDesc:'Kedua varian sekaligus: Cream/Beige dan Deep Navy Blue dalam satu set koleksi.',
+          collectorEditionLabel:'Collector\'s Edition',
+          
           cosmicFeature:'<strong>Bonus track eksklusif:</strong> “x-Friends (After Hours Reimagined)”',
           cosmicDesc:'Cosmic Orange Collector\'s Edition, dengan bonus track eksklusif yang hanya tersedia di edisi ini.',
           burgundyDesc:'Collector\'s Edition premium yang dicetak di atas vinyl After Hours Burgundy, dibuat untuk koleksi fisik.',
-          preorderNow:'Pre-order sekarang ↗',
-          soldOut:'Sold out',
-          moreColorsHeading:'Warna lainnya · Segera hadir',comingSoonTag:'Segera hadir',releaseDateNote:'Tanggal rilis: 18 September 2026.',
-          alsoAvailableHeading:'Tersedia juga · Vinyl Standar',vinylAvailableTag:'Vinyl LP · Tersedia',
+          
+          
+          
+          
           typePhysical2026:'Fisik · 2026',
           xfriendsDesc:'Edisi vinyl resmi dari <em>x-Friends (After Hours)</em>. Cetakan fisik standar untuk era After Hours.',
-          buyVinyl:'Beli vinyl ↗',
-          availabilityNote:'<strong>Ketersediaan:</strong> Collector\'s Edition xoxo, i\'m done (After Hours) dan x-Friends (After Hours) sudah bisa di-pre-order dan dibeli sekarang lewat Payhip.',
-          merchKicker:'Merchandise',merchTitle:'Kenakan era ini.',merchDesc:'Barang dan apparel resmi HAFYZ akan segera hadir di Store.',
+          
+          
+          merchKicker:'Merchandise',merchTitle:'Kenakan era ini.',
           tshirtsTitle:'Kaos.',tshirtsDesc:'Apparel resmi HAFYZ dengan desain khas tiap era.',
           postersTitle:'Poster.',postersDesc:'Karya seni fisik, poster tur, dan cetakan terbatas.',
           objectsTitle:'Objek.',objectsDesc:'Edisi kecil dan barang yang dibuat seputar musik.',
-          bundlesKicker:'Bundel',bundlesTitle:'Lebih banyak untuk disimpan.',bundlesDesc:'Kombinasi terbatas musik, artwork, dan merchandise akan muncul di sini.',
-          digitalMerchTitle:'Digital + Merch.',digitalMerchDesc:'Padukan rilisan digital dengan barang fisik pilihan.',
+          bundlesKicker:'Bundel',bundlesTitle:'Lebih banyak untuk disimpan.',
+          digitalMerchTitle:'Digital + Merch.',
           deluxeTitle:'Edisi deluxe.',deluxeDesc:'Paket digital yang diperluas dengan materi tambahan.',
-          limitedDropsTitle:'Drop terbatas.',limitedDropsDesc:'Rilisan jumlah terbatas, tersedia selama masih ada.',
+          limitedDropsTitle:'Drop terbatas.',
           contactKicker:'Pembaruan Toko',contactTitle:'Tetap terhubung.',contactDesc:'Dapatkan info saat rilisan digital, merchandise, dan drop terbatas baru hadir.',
           updatesLead:'Jadi yang pertama tahu saat ada hal baru di HAFYZ Store.',
           getUpdates:'Dapatkan info',noSpamNote:'Tanpa spam. Berhenti berlangganan kapan saja.',
-          notifyOk:'Terima kasih — cek email kamu untuk konfirmasi langganan.',
-          footerBrandCopy:'Website resmi HAFYZ. Musik, live, press, dan pilihan karya dari dunia SOUR+.',
-          footerExplore:'Jelajahi',footerTour:'Tur',footerAbout:'Tentang',
-          footerProfessional:'Profesional',footerPressKit:'Press Kit',
-          footerLegal:'Legal',footerPrivacy:'Kebijakan Privasi',footerTerms:'Ketentuan Penggunaan',
-          footerCopyright:'© 2026 HAFYZ, di bawah lisensi eksklusif SOUR+ Entertainment Inc. Semua hak dilindungi.',
-          footerMadeWith:'Dibuat dengan 🖤 di Pekanbaru'
+          
+          
+          
+          
+          
+          
+          
         }
       };
       let currentLang='en';

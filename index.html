@@ -253,7 +253,29 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 -->
-</head><body>
+<style>
+.releases{display:grid;position:relative;isolation:isolate;touch-action:pan-y pinch-zoom;background:#2a0911}
+.releases .hero{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .64s ease,visibility 0s .64s;pointer-events:none;min-width:0}
+.releases .showing{opacity:1;visibility:visible;pointer-events:auto;transition-delay:0s;z-index:1}
+.releases .other{background:radial-gradient(ellipse at 58% 12%,var(--light),var(--dark) 92%)}
+.other .photo{background-position:center}
+.releases .copy{padding-bottom:100px}
+.other h2{font-size:8.25vw;margin:16px 0 26px}
+.s3 h2{font-size:10vw}.s4 h2{font-size:7.15vw}
+.s4 h2 small{display:block;letter-spacing:.2em;margin-top:24px;line-height:1.5}
+.switches{position:absolute;bottom:24px;right:3%;width:45%;display:flex;align-items:center;justify-content:center;z-index:3}
+.switches button{display:grid;place-items:center;width:44px;height:44px;color:var(--milk)}
+.switches svg{width:20px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round}
+.switches .pick:before{content:"";width:32px;height:2px;background:currentColor;opacity:.4}
+.switches .pick[aria-pressed=true]:before{opacity:1;height:3px}
+.rotation{margin-left:7px}.rotation svg{width:16px;stroke-width:2.4}
+.switches button:focus-visible{outline:2px solid currentColor;outline-offset:-3px}
+@media(max-width:760px){
+.releases .copy{padding:12px 4vw 78px}.switches{width:100%;right:0;bottom:13px}
+.other h2{font-size:16vw;margin:12px 0 20px}.s3 h2{font-size:20vw}.s4 h2{font-size:14vw}.s4 h2 small{font-size:12px;margin-top:16px}
+.other .photo{background-position:center 30%}.switches button{width:min(13vw,44px)}}
+@media(prefers-reduced-motion:reduce){.releases .hero{transition:none}}
+</style></head><body>
 <div id="hafyzCookieBanner" hidden>
   <div class="hafyz-cookie-row">
     <div class="hafyz-cookie-copy">
@@ -284,11 +306,20 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <a href="https://youtube.com/@itsmehafyz" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="0" y="4" width="24" height="16" rx="5"/><path fill="#fff7e9" d="M10 8v8l7-4z"/></svg></a>
 <a href="https://tiktok.com/@gkrkdlzm" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M13 1h4q0 5 6 6v4q-4 0-6-2v7a7.5 7.5 0 1 1-9-7.4v4.2a3.4 3.4 0 1 0 5 3Z"/></svg></a>
 <a href="https://music.apple.com/us/artist/hafyz/1754145654" aria-label="Apple Music"><svg viewBox="0 0 24 24"><path d="M17 1q0 5-5 5 0-4 5-5M12 7.5q6-3 9 1-5 5 1 8-3 8-7 6-3-1-5 0-4 2-7-6Q0 4 12 7.5"/></svg></a></div></header>
-<main><section class="hero"><div class="photo" role="img" aria-label="HAFYZ makes a heart with his hands on the butterflies cover"></div><div class="copy"><span class="label">The new single</span>
+<main><div class="releases" role="region" aria-label="Featured releases" aria-roledescription="carousel"><section class="hero showing" aria-label="1 / 4"><div class="photo" role="img" aria-label="HAFYZ makes a heart with his hands on the butterflies cover"></div><div class="copy"><span class="label">The new single</span>
 <h1>butterflies<svg class="wing" viewBox="0 0 90 75" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M43 42C36 15 -6 -5 6 22Q9 35 24 40C-4 57 31 76 43 44C56 78 87 55 63 40C88 29 96 -8 70 9Q53 19 43 42Z M43 52Q46 26 35 21M43 41Q46 23 52 20M20 39Q33 40 43 43L66 39M42 42Q16 13 8 13M45 42Q70 17 81 12M43 43L23 58M44 43L62 57"/></svg></h1><div class="date">January 8, 2027</div>
 <div class="actions"><a class="pill" href="https://too.fm/hafyzbutterflies" target="_blank" rel="noopener">Pre-save</a></div>
 <div class="player"><button class="play" aria-label="Play preview"><svg viewBox="0 0 16 16"><path d="M3 1v14l12-7Z"/></svg></button><div class="seek"><input aria-label="Preview position" type="range" min="0" max="15" step=".1" value="0"></div><span class="time">0:15</span></div><audio src="/preview.mp3" preload="metadata"></audio></div></section>
-</main>
+<section class="hero other s2" inert aria-hidden="true" aria-label="2 / 4" style="--light:#785346;--dark:#301922"><div class="photo" role="img" aria-label="December, with You" style="background-image:url(/press/cover-december-with-you.jpg)"></div>
+ <div class="copy"><span class="label" data-id="EP liburan">The holiday EP</span><h2>December,<br>with You</h2><div class="date" data-id="Sudah rilis">Out Now</div>
+ <div class="actions"><a class="pill" href="https://ffm.to/decemberwithyou" target="_blank" rel="noopener">Listen Now</a></div></div></section><section class="hero other s3" inert aria-hidden="true" aria-label="3 / 4" style="--light:#704e35;--dark:#2d211d"><div class="photo" role="img" aria-label="mistletoe" style="background-image:url(/press/cover-mistletoe-v2.jpg)"></div>
+ <div class="copy"><span class="label" data-id="Singel liburan">Holiday single</span><h2>mistletoe</h2><div class="date" data-id="Sudah rilis">Out Now</div>
+ <div class="actions"><a class="pill" href="https://ffm.to/hafyzmistletoe" target="_blank" rel="noopener">Listen Now</a></div></div></section><section class="hero other s4" inert aria-hidden="true" aria-label="4 / 4" style="--light:#374762;--dark:#111626"><div class="photo" role="img" aria-label="xoxo, i’m done (After Hours Deluxe)" style="background-image:url(/press/xoxo-deluxe-cover.jpg)"></div>
+ <div class="copy"><span class="label" data-id="Album">The album</span><h2>xoxo, i’m done<small>After Hours Deluxe</small></h2><div class="date" data-id="Sudah rilis">Out Now</div>
+ <div class="actions"><a class="pill" href="https://ffm.to/xidahdeluxe" target="_blank" rel="noopener">Listen Now</a></div></div></section><div class="switches" hidden>
+<button class="prev" aria-label="Previous release"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="pick" aria-label="butterflies" aria-pressed="true"></button><button class="pick" aria-label="December, with You" aria-pressed="false"></button><button class="pick" aria-label="mistletoe" aria-pressed="false"></button><button class="pick" aria-label="xoxo, i’m done (After Hours Deluxe)" aria-pressed="false"></button>
+<button class="next" aria-label="Next release"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+<button class="rotation" aria-label="Pause slideshow"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button></div></div></main>
 <section class="join-area"><h2 data-id="Tetap terhubung">Stay close.</h2><form class="newsletter-form" id="newsletterForm"
       action="https://hafyz.us14.list-manage.com/subscribe/post?u=71391a9e879a55c99a581a567&amp;id=ac61a49750&amp;f_id=004aeae0f0"
       method="post" target="_blank" rel="noopener">
@@ -380,5 +411,60 @@ try{if(localStorage.getItem('hzLang')==='id')$('.lang [lang=id]').click()}catch{
  window.addEventListener('focus',syncRelease);
  document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',syncRelease));
  syncRelease();
+})();
+</script><script>
+(()=>{
+ const root=document.querySelector('.releases'), slides=[...root.querySelectorAll('.hero')], picks=[...root.querySelectorAll('.pick')],audio=root.querySelector('audio'),toggle=root.querySelector('.rotation');
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+ let current=0,paused=reduce.matches,timer,start,over=false,inView=true;
+ function schedule(){
+   clearTimeout(timer);
+   if(!paused && audio.paused && !document.hidden && inView && !over && !slides[current].contains(document.activeElement)) timer=setTimeout(()=>go(current+1),8000);
+ }
+ function label(){
+   const id=document.documentElement.lang==='id';
+   toggle.setAttribute('aria-label',paused?(id?'Putar slideshow':'Play slideshow'):(id?'Jeda slideshow':'Pause slideshow'));
+   toggle.querySelector('path').setAttribute('d',paused?'M6 4L19 12L6 20Z':'M8 5v14M16 5v14');
+   root.querySelector('.prev').setAttribute('aria-label',id?'Rilisan sebelumnya':'Previous release');
+   root.querySelector('.next').setAttribute('aria-label',id?'Rilisan berikutnya':'Next release');
+ }
+ function go(index){
+   const next=(index+slides.length)%slides.length;
+   if(current===0&&next!==0){audio.pause();if(audio.currentTime)audio.currentTime=0}
+   current=next;
+   slides.forEach((el,i)=>{el.classList.toggle('showing',i===next);el.inert=i!==next;el.setAttribute('aria-hidden',String(i!==next));picks[i].setAttribute('aria-pressed',String(i===next))});
+   over=false;schedule()
+ }
+ root.querySelector('.prev').onclick=()=>go(current-1);
+ root.querySelector('.next').onclick=()=>go(current+1);
+ picks.forEach((b,i)=>b.onclick=()=>go(i));
+ toggle.onclick=()=>{paused=!paused;label();schedule()};
+ root.addEventListener('keydown',e=>{
+   if(e.target.closest('.player')||!['ArrowLeft','ArrowRight'].includes(e.key))return;
+   e.preventDefault();go(current+(e.key==='ArrowLeft'?-1:1));picks[current].focus({preventScroll:true})
+ });
+ root.addEventListener('touchstart',e=>{
+   start=e.touches.length===1&&!e.target.closest('a,button,.player')?e.touches[0]:null;
+   if(start)clearTimeout(timer)
+ },{passive:true});
+ root.addEventListener('touchend',e=>{
+   if(!start)return;
+   const dx=e.changedTouches[0].clientX-start.clientX,dy=e.changedTouches[0].clientY-start.clientY;
+   start=null;if(Math.abs(dx)>48&&Math.abs(dx)>Math.abs(dy)*1.4)go(current+(dx<0?1:-1));else schedule()
+ },{passive:true});
+ root.addEventListener('touchcancel',()=>{start=null;schedule()});
+ root.querySelectorAll('.actions,.player').forEach(el=>{
+   el.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){over=true;schedule()}});
+   el.addEventListener('pointerleave',()=>{over=false;schedule()})
+ });
+ root.addEventListener('focusin',schedule);root.addEventListener('focusout',()=>setTimeout(schedule,0));
+ audio.addEventListener('play',schedule);
+ audio.addEventListener('pause',schedule);
+ audio.addEventListener('ended',()=>{if(document.activeElement===root.querySelector('.play')&&!document.activeElement.matches(':focus-visible'))document.activeElement.blur();schedule()});
+ document.addEventListener('visibilitychange',schedule);
+ document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',label));
+ if('IntersectionObserver' in window)new IntersectionObserver(([entry])=>{inView=entry.isIntersecting;schedule()}).observe(root);
+ reduce.addEventListener?.('change',()=>{if(reduce.matches){paused=true;label();schedule()}});
+ root.querySelector('.switches').hidden=false;label();schedule()
 })();
 </script></body></html>
